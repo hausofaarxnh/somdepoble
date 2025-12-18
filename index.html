@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="estils.css">
+    <title>SOM DE POBLE</title>
+</head>
+
+<body>
+
+    <!--Comença el header-->
+    <header class="menu_navegacio">
+        <div class="container">
+         <nav class="menu">
+
+            <!--LOGO-->
+            <div class="menu_logo">
+                <a href="index.html">
+                    <img src="RECURSOS/logonou.svg" alt="Logo web som de poble" class="logo_image">
+                </a>
+            </div>
+
+            <!--ENLLAÇOS MENU (hamburger CSS-only) -->
+            <input type="checkbox" id="menu-toggle" class="menu_toggle_checkbox" aria-hidden="true">
+            <label for="menu-toggle" class="menu_toggle_label" aria-hidden="false" aria-label="Abrir menú">
+                <span class="hamburger_bar"></span>
+                <span class="hamburger_bar"></span>
+                <span class="hamburger_bar"></span>
+            </label>
+
+            <div class="menu_enllaços">
+                <ul class="menu_llista" id="main-menu">
+                    <li class="menu_item"><a href="quisom.html" class="menu_item--text">Qui som</a></li>
+                    <li class="menu_item"><a href="quefem.html" class="menu_item--text">Que fem</a></li>
+                    <li class="menu_item"><a href="noticies.html" class="menu_item--text">On actuem</a></li>
+                    <li class="menu_item"><a href="onactuem.html" class="menu_item--text">Notícies</a></li>
+                    <li class="menu_item"><a href="festesoci.html" class="menu_item--text menu_item--textboto">Fes-te soci</a></li>
+                </ul>
+            </div>
+         </nav>
+        </div>
+    </header>
+    
+
+    <!-- Comença el HERO a banda per a poder donar-li un tamany diferent al del container MAIN-->
+        
+         <section class="hero">
+             <div class="hero_contenidor">
+                <h1 class="hero_titular">Digues "sí" al valencià</h1>
+                <p class="hero_subtitular">Signa la petició per a què el valencià <br> siga llengua vehicular als nostres col·legis.</p>
+                
+                <div class="hero_CTA">
+                 <a href="#" class="hero_cta_text">SIGNA</a>
+                </div>
+            </div>
+        </section>
+
+    <!--Comença el main-->
+
+    <main class="container">
+        <!--Comença NOTICIES-->
+        <section class="noticias">
+            
+            <div class="noticies_contenidor">
+                <article class="noticia_card">
+                    <img src="RECURSOS/noticia1.webp" class="noticia_image" alt="noticias som de poble ong">
+                    <div class="noticia_contingut">
+                        <h3 class="noticia_titol">L`horta històrica d'Alaquàs</h3>
+                        <p class="noticia_text">Veïns i associacions locals han format una cadena humana per a protegir els camps amenaçats per un nou projecte urbanístic. Veïns i associacions locals han format una cadena humana per a protegir els camps amenaçats per un nou projecte urbanístic.</p>
+                        <a href="noticies.html" class="noticia_enllaç">Llegir més</a>
+                    </div>
+                </article>
+
+                <article class="noticia_card">
+                    <img src="RECURSOS/noticia2.webp" class="noticia_image" alt="noticias som de poble ong">
+                    <div class="noticia_contingut">
+                        <h3 class="noticia_titol">Jovens lluiten pel valencià</h3>
+                        <p class="noticia_text">Un grup d'estudiants de diferents comarques han creat un mural col·lectiu al barri del Carmen. Un grup d'estudiants de diferents comarques han creat un mural col·lectiu al barri del Carmen.</p>
+                        <a href="noticies.html" class="noticia_enllaç">Llegir més</a>
+                    </div>
+                </article>
+
+                <article class="noticia_card">
+                    <img src="RECURSOS/noticia3.webp" class="noticia_image" alt="noticias som de poble ong">
+                    <div class="noticia_contingut">
+                        <h3 class="noticia_titol">Salven el centre cultural d'Ondara</h3>
+                        <p class="noticia_text">Amb concentracions i replegada de firmes, el poble d'Ondara ha aconseguit que l'ajuntament mantinga obert el seu espai cultural, símbol de participació i creativitat local.</p>
+                        <a href="noticies.html" class="noticia_enllaç">Llegir més</a>
+                    </div>
+                </article>
+
+                <article class="noticia_card">
+                    <img src="RECURSOS/noticia4.webp" class="noticia_image" alt="noticias som de poble ong">
+                    <div class="noticia_contingut">
+                        <h3 class="noticia_titol">Reforestació a la Ribera alta</h3>
+                        <p class="noticia_text">Més de 200 voluntaris es reuniren el passat diumenge per a plantar espècies autòctones a una zona devastada pels incendis.</p>
+                        <a href="noticies.html" class="noticia_enllaç">Llegir més</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+       <!-- Comença LINIES D'ACTUACIÓ -->
+        <section class="linies_actuacio">
+            <div class="actuacio_text">
+                <h2 class="actuacio_titol">Les nostres línies d'actuació</h2>
+                <p class="actuacio_subtitol">Treballem per enfortir la cultura valenciana, el territori i la comunitat a través d’accions que impulsen la participació, la solidaritat i la defensa del nostre patrimoni. Cada línia reflectix un compromís ferm amb el poble, la llengua i el futur que volem construir junts.</p>
+            </div>
+
+            <div class="actuacio_contenidor">
+                <article class="actuacio_card actuacio_card--1">
+                    <a href="onactuem.html"><img src="RECURSOS/valencia.webp" alt="" class="actuacio_image"></a>
+                    <h3 class="actuacio_nom">Cultura i llengua</h3>
+                </article>
+
+                <article class="actuacio_card actuacio_card--2">
+                    <a href="onactuem.html"><img src="RECURSOS/territori.webp" alt="" class="actuacio_image"></a>
+                    <h3 class="actuacio_nom">Comunitat i territori</h3>
+                </article>
+
+                <article class="actuacio_card actuacio_card--3">
+                    <a href="onactuem.html"><img src="RECURSOS/solidaritat.webp" alt="" class="actuacio_image"></a>
+                    <h3 class="actuacio_nom">Acció social i solidaritat</h3>
+                </article>
+            
+            </div>
+        </section>
+
+        <!-- Comença FORMULARI-->
+        <section class="formulari_contenidor">
+
+            <div class="formulari_esquerra">
+                <h2 class="formulari_titol">Fes-te soci</h2>
+                <p class="formulari_descripcio">Uneix-te a la nostra comunitat i rep tota la informació sobre activitats, iniciatives i accions per defensar la cultura i la llengua valenciana.</p>
+            </div>
+            
+            <form class="formulari" action="/action_page.php" method="post">
+                <div class="formulari_grup">
+                    <label for="Tratamiento" class="formulari_item">Tractament</label>
+                    <input type="text" name="Tractament" id="Tractament" class="formulari_caixatext">
+                </div>
+
+                <div class="formulari_grup">
+                    <label for="Nom" class="formulari_item">Nom</label>
+                    <input type="text" name="Nom" id="Nom" required class="formulari_caixatext">
+                </div>
+
+                <div class="formulari_grup">
+                    <label for="Cognoms" class="formulari_item">Cognoms</label>
+                    <input type="text" name="Cognoms" id="Cognoms" required class="formulari_caixatext">
+                </div>
+
+                <div class="formulari_grup">
+                    <label for="Email" class="formulari_item">E-mail</label>
+                    <input type="email" name="email" id="email" required class="formulari_caixatext">
+                </div>
+                
+                <div class="boto">
+                    <div class="buit_formulari"></div>
+                    <input type="submit" value="Enviar" class="formulari_boto">
+                </div>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Comença FOOTER -->
+
+    <footer class="footer">
+       <div class="footer_contenidor">
+            <div class="footer_contingut">
+                <div class="footer_contacte">
+                    <h3 class="footer_titol">Contacte</h3>
+                    <div class="footer_info">
+                        <div class="footer_item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+34 722 743 659</span>
+                        </div>
+                        <div class="footer_item">
+                            <i class="fas fa-envelope"></i>
+                            <span>somdepobleong@gmail.com</span>
+                        </div>
+                        <div class="footer_item">
+                            <i class="fa-solid fa-map-pin"></i>
+                            <span>Avinguda Cervantes 36, baix</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer_rrss">
+                <h3 class="footer_titol">Segueix-nos</h3>
+                <div class="footer_icones">
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                </div>
+            </div>
+       
+
+            <hr class="footer_separador">
+
+            <div class="footer_inferior">
+                <div class="footer_copyright">
+                    &copy; 2025 SOM DE POBLE.  Todos los derechos reservados.
+                </div>
+
+                <div class="footer_legal">
+                    <a href="#">Avís legal</a>
+                    <a href="#">Politica de privacitat</a>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+</footer>
+
+</body>
+</html>

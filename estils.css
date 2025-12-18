@@ -1,0 +1,580 @@
+/*ESTILS GENERALS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --colorTextos: rgb(93,121,69);
+    --colorFons: rgb(255, 255, 255);
+    --colorFonsVerdClar:rgb(221, 224, 202);
+    --colorBotons:rgb(81, 134, 74); 
+    --colorTextosSecundaris:rgb(0, 0, 0);
+
+    /*Aquesta es la paleta de color a gastar en la pàgina web */
+
+}
+
+html{
+    font-size: 16px; /* Aquest és l'estil que defineix l'espai per al rem*/
+}
+
+/* Sticky footer layout: cuerpo como columna flex para que el footer quede abajo sin superponer contenido */
+html, body { height: 100%; }
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1 0 auto; }
+
+
+.montserrat{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+
+  /* Aquesta és l'informació base de la tipografia */
+}
+
+body{
+    font-family: "Montserrat", sans-serif; 
+    color: var(--colorTextos);
+    font-size: 1rem;
+    background-color: var(--colorBackground);
+    height: 100%; /* Per a que ocupe tota la pàgina */
+}
+
+
+/* DEFINIM CONTENIDOR */
+.container{
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    overflow: hidden;
+    /* border: 1px dotted; */
+}
+
+/* ESTILS HEADER */
+
+.menu_navegacio{
+    width: 100%; /* Per a que el color de fondo estiga en tota la pàgina */
+    background-color: var(--colorFonsVerdClar);
+    /* border: 1px dotted; */
+}
+
+.menu{
+    display: flex; /* fica el logo i enllaços en fila */
+    justify-content: space-between; /* logo a l'esquerra, ellaços a la dreta */
+    align-items: center; /* tot centrat */
+    height: 70px; /* fixa altura del menu */
+    /* border: 3px dotted; */
+}
+
+/* Ocultar el toggle por defecto (solo mostrar en móvil via @media) */
+.menu_toggle_checkbox{ position: absolute; left: -9999px; /* off-screen but accessible */ }
+.menu_toggle_label{ display: none; background:transparent; border:none; cursor:pointer; padding:8px; }
+.menu_toggle_label .hamburger_bar{ display:block; width:22px; height:2px; background:var(--colorTextos); margin:4px 0; transition: transform 0.25s ease, opacity 0.25s ease; }
+.menu{ position: relative; }
+
+.menu_logo{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 150px;
+    margin-left: 15px;
+    /* border: 1px dotted; */
+}
+
+.logo_image{
+    display: block;
+    width: 100%;
+}
+
+.menu_llista{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    justify-content: space-evenly; /* per a separar els enllaços en les mateixes distancies */
+    gap: 3.5rem;
+    margin-right: 15px;
+}
+
+.menu_item--text{
+    font-weight: 500;
+    text-decoration: none; /* per a llevar la línia de baix dels enllaços */
+    color: var(--colorTextos);
+    font-size: 1rem;
+}
+
+.menu_item:hover{
+    transform: scale(1.02); /* animació de transformació del botó */
+}
+
+.menu_item--textboto{
+    font-weight: bold;
+    border: 3px solid var(--colorTextos);
+    border-radius: 28px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.menu_item--textboto:hover{
+    color: white;   
+    background-color: var(--colorBotons);
+    border: solid var(--colorBotons);
+}
+
+
+/* ESTILS HERO */
+
+.hero{
+    min-height: 600px; /* asegurar que no se reduzca al activar footer sticky */
+    width: 100%;
+    background-image: url(RECURSOS/image_hero.webp);
+    background-size: cover;
+    object-fit: cover;
+    background-position: center;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center; /* centrar verticalmente */
+    justify-content: center; /* centrar contenido horizontalmente en desktop */
+}
+
+.hero_contenidor{
+    width: 50%;
+    max-width: 800px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /* centrar elementos horizontalmente */
+    margin: 0 auto; /* centrar el contenedor en el hero */
+    gap: 1rem;
+    /* border: 1px dotted; */
+}
+
+.hero_titular{
+    font-size: 3rem;
+    color: var(--colorTextos);
+}
+
+.hero_subtitular{
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    color: var(--colorTextosSecundaris);
+}
+
+.hero_CTA{
+    background-color: var(--colorBotons);
+    border-radius: 25px;
+    padding: 10px 40px;
+    margin: 10px 0;
+}
+
+.hero_cta_text{
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--colorFons);
+}
+
+.hero_CTA:hover{
+    box-shadow: 0 2px 8px rgb(99, 99, 99);
+    transform: scale(1.05);
+}
+
+/* Estils Noticies */
+
+.noticies_contenidor{
+    display: flex;
+    padding: 4rem 0;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.noticia_card{
+    background-color: white;
+    border-radius: 0.5rem;
+    overflow: hidden; /* todo el contenido que se salga se esconde */
+    max-width: 220px;
+    box-shadow: 0 2px 8px rgb(197, 197, 197);
+}
+
+.noticia_card:hover{
+    box-shadow: 0 4px 20px rgb(156, 156, 156);
+}
+
+.noticia_image{
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /*para que la imagen no se ajuste fea */
+    display: block; /*convertirla en bloque para que se coloque encima del div */
+}
+
+.noticia_contingut{
+    padding: 1,5rem;
+    display: flex;
+    flex-direction: column;
+    height: 220px; /* si no la definimos no tiene sentido justificar el contenido */
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.noticia_text{
+    color: var(--colorTextosSecundaris);
+    font-size: 0,9rem;
+    line-height: 1,5;
+    max-height: 80px;
+    overflow: hidden; /*solo sirve si definimos un maximo de tamaño, para que tape el texto que sobra */
+}
+
+.noticia_enllaç{
+    text-decoration: none;
+    color: var(--colorTextos);
+    font-weight: light;
+
+}
+
+.noticia_enllaç:hover{
+    font-weight: bold;
+    transform: scale(1.02);
+}
+
+
+
+
+/* Estils Línies d'actuació */
+
+.linies_actuacio{
+    margin: 50px 0 150px 0; /* Marge per a separació entre seccions */
+}
+
+.actuacio_text{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    align-content: center;
+    width: 70%;
+    gap: 1rem;
+    /* border: 1px dotted; */
+}
+
+.actuacio_titol{
+    text-align: center;
+    font-size: 1,8rem;
+    color: var(--colorTextos);
+}
+
+.actuacio_subtitol{
+    text-align: center;
+    font: 1rem;
+    font-weight: 450;
+    color: var(--colorTextos);
+    
+}
+
+.actuacio_contenidor{
+    display: flex; /* Para ponerlos en fila horizontal */
+    padding: 4rem 0;
+    flex-wrap: wrap; /* si los elementos no caben, se ponen uno debajo del otro en orden */
+    justify-content: space-evenly; /*Para alinearlos entre ellos con un espacio */
+    gap: 1rem; /* esto sirve para separar que los círculos queden muy pegados con el wrap */
+}
+
+.actuacio_card{
+    width: 250px;
+    height: 125px; /*si no le damos anchura,se nos va a adaptar a la anchura del elemento de dentro que más ancho sea */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px dotted; */
+    gap: 1rem;
+}
+
+.actuacio_image{
+    width: 250px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.actuacio_image:hover{
+    transform: scale(1.07);
+    transition: 0,3s;
+    box-shadow: 0 2px 8px rgb(192, 192, 192);
+}
+
+.actuacio_nom{
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+
+/* Estils Formulari */
+
+.formulari_contenidor{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: top;
+    margin: 0 0 100px 0;
+}
+
+.formulari_esquerra{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin: 0 20px;
+    gap: 1rem;
+    /* border: 1px dotted; */
+}
+
+.formulari_titol{
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.formulari_descripcio{
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: justify;
+}
+
+.formulari{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* border: 1px dotted; */
+    padding: 20px 40px 15px 40px;
+    background-color: var(--colorFonsVerdClar);
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgb(233, 233, 233);
+}
+
+.formulari_grup{
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.formulari_item{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--colorTextos);
+}
+
+.formulari_caixatext{
+    border: none;
+    border-radius: 5px;
+    width: 80%;
+    padding: 5px;
+    box-shadow: inset 0 2px 8px rgb(231, 231, 231);
+}
+
+.boto{
+    display: flex;
+    justify-content: space-between;
+}
+
+.formulari_boto{
+    width: 20%;
+    border: none;
+    background-color: var(--colorBotons);
+    border-radius: 8px;
+    padding: 5px;
+    font-family: "Montserrat", sans-serif;
+    color: var(--colorFons);
+    font-size: 0.9rem;
+    font-weight: 450;
+}
+
+.formulari_boto:hover{
+    background-color: var(--colorFons);
+    color: var(--colorTextos);
+}
+
+
+
+
+
+
+
+
+/* Estils Footer */
+
+.footer{
+    background-color: var(--colorFonsVerdClar);
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgb(228, 228, 228);
+}
+
+.footer_contenidor{
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    overflow: hidden;
+    /* border: 2px dotted rgb(158, 151, 151); */
+}
+
+.footer_contingut{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.footer_contacte{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer_titol{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.footer_info{
+    gap: 1rem;
+    font-size: 0.9rem;
+    font-weight: 400;
+
+}
+
+.footer_rrss{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    gap: 0.5rem;
+}
+
+.footer_icones{
+    display: flex;
+    gap: 1rem;
+}
+
+.footer_icones a{
+    color: var(--colorTextos);
+    font-size: 1.5rem;
+    gap: 1.5rem;
+}
+
+.footer_icones a:hover{
+    color: var(--colorFons);
+}
+
+.footer_separador{
+    border: none;
+    height: 2px;
+    width: 100%;
+    background-color: var(--colorTextos);
+    margin: 1rem 0;
+}
+
+.footer_inferior{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_copyright{
+    color: var(--colorTextos);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.footer_legal a{
+    color: var(--colorTextos);
+    font-size: 0.9rem;
+    text-decoration: none;
+    gap: 2rem;
+}
+
+.footer_legal a:hover{
+    text-decoration: underline;
+}
+
+/* ---------- AJUSTES MÓVIL (max-width: 767px): menú desplegable y linies_actuacio fixes ---------- */
+@media (max-width: 767px) {
+    /* permitir que el menú desplegable se muestre fuera del contenedor */
+    .container { overflow: visible; }
+
+    /* Botón hamburguesa */
+    .menu_toggle_label {
+        display: block;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 8px 12px;
+        position: absolute;
+        right: 18px;
+        top: 18px;
+        z-index: 99999;
+    }
+    .menu_toggle_label:focus { outline: 2px solid rgba(0,0,0,0.12); border-radius: 6px; }
+    /* Si el checkbox (off-screen) recibe focus, mostrar el outline en la etiqueta para accesibilidad */
+    #menu-toggle:focus + .menu_toggle_label { outline: 2px solid rgba(0,0,0,0.12); border-radius: 6px; }
+
+    /* Animación: transformar en X cuando está checked */
+    #menu-toggle:checked + .menu_toggle_label .hamburger_bar:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    #menu-toggle:checked + .menu_toggle_label .hamburger_bar:nth-child(2) { opacity: 0; }
+    #menu-toggle:checked + .menu_toggle_label .hamburger_bar:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+    /* Menú: oculto por defecto y desplegable con .open */
+    .menu_llista { display: none; position: absolute; top: 64px; right: 12px; background: var(--colorFons); width: calc(100% - 48px); max-width: 320px; box-shadow: 0 8px 24px rgba(0,0,0,0.12); flex-direction: column; gap: 0; padding: 8px; border-radius: 8px; }
+    /* Mostrar menú cuando el checkbox está checked (CSS-only) */
+    #menu-toggle:checked ~ .menu_enllaços .menu_llista { display: flex; }
+    .menu_item { padding: 10px 12px; }
+    .menu_item + .menu_item { border-top: 1px solid rgba(0,0,0,0.06); }
+
+    /* Asegurar que el header no empuje el contenido cuando se abre el menú */
+    .menu_navegacio { position: relative; }
+
+    /* Linies d'actuacio: quitar alturas fijas para mostrar título */
+    .actuacio_card { width: 100%; max-width: 420px; height: auto; padding: 12px; align-items: stretch; }
+    .actuacio_image { width: 100%; height: auto; border-radius: 8px; }
+    .actuacio_nom { margin-top: 0.5rem; text-align: center; display: block; color: var(--colorTextos); }
+
+    /* Ajustes adicionales para legibilidad */
+    .menu_llista a { color: var(--colorTextos); }
+
+    /* Footer: mantener los iconos en fila centrada con wrap y mejor area de touch */
+    .footer_icones { flex-direction: row; justify-content: center; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+    .footer_icones a { display: inline-flex; padding: 8px; min-width: 40px; min-height: 40px; align-items: center; justify-content: center; font-size: 1.1rem; border-radius: 6px; }
+    .footer_rrss { text-align: center; }
+
+    /* Hero responsive: centrar texto solo en mobile (<=767px) */
+    .hero_contenidor { align-items: center; text-align: center; margin-left: 0; margin-right: 0; padding: 0 12px; width: 100%; }
+    .hero_titular { font-size: clamp(1.4rem, 6vw, 2rem); }
+    .hero_subtitular { font-size: 1rem; }
+    .hero_CTA { margin: 0.75rem auto 0; }
+}
+
+/* Correcciones específicas: hero, noticias y formulario en móvil */
+@media (max-width: 767px) {
+    /* Nota: el Hero mantiene su estilo original (alineado a la derecha). */
+
+    /* Noticias: centrar y hacer cards full-width con max-width razonable */
+    .noticies_contenidor { justify-content: center; padding: 1.5rem 0; gap: 1rem; }
+    .noticia_card { width: 100%; max-width: 360px; margin: 0 auto; }
+    .noticia_image { height: 200px; }
+
+    /* Formulario: apilar y hacer inputs y botones full-width */
+    .formulari_contenidor { flex-direction: column; align-items: stretch; padding: 0 12px; }
+    .formulari_esquerra, .formulari { width: 100%; margin: 0; }
+    .formulari { padding: 14px; }
+    .formulari_grup { flex-direction: column; gap: 0.6rem; }
+    .formulari_caixatext { width: 100%; }
+    .boto { justify-content: center; }
+    .formulari_boto { width: 100%; max-width: 320px; display: block; margin: 0 auto; }
+    /* Separación y padding específico para el botón 'Fes-te soci' en el menú móvil */
+    .menu_llista .menu_item--textboto { display: block; padding: 12px 18px; margin-top: 10px; border-radius: 6px; text-align: center; }
+}
+
+/* Fin ajustes móvil */
